@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClassLibrary1/OperationsLibrary.csproj" Id="0040a47f-00c0-4ab0-a794-cb01aa6da3ff" />
+  <Project Path="ConsoleApp1/operationsApplication.csproj" Id="134dda66-ff59-46da-91f6-82642cfa56e4" />
+  <Project Path="Operations Unit Testing/OperationsUnitTesting.csproj" Id="458f7261-907f-434b-b146-b2b664c62fd6" />
+</Solution>
